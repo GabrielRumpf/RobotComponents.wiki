@@ -1,3 +1,8 @@
+*** Description
+
+The "/Action: Target/" Component is used to define a Target for Robot Movement.
+
+
 *** Parameter
 
 *Name*: Defines the Name of the Target. Each Target Name should be unique. First Letter shouldn't be a number. Don't use special characters.
@@ -6,11 +11,13 @@
 
 *Axis Configuration*: Defines the Axis Configuration of the Robot to reach the defined Target Plane. The range is 0 to 7.
 
+
 *** Usage
 
-*Simulation:* Plug a Target into the "/Inverse Kinematics Component/" to get the Robots Axis Values
+*Simulation:* Plug the "/Action: Target/" Component into the "/Inverse Kinematics/" Component to get the Robots Axis Values. 
 
-*Code Generation:* Plug a Target into a "/Action: Movement Component/" to define a Robot Movement
+*Code Generation:* Plug the "/Action: Target/" Component into a "/Action: Movement/" Component to define a Robot Movement.
+
 
 *** Examples
 
