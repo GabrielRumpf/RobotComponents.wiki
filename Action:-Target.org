@@ -1,0 +1,15 @@
+*** Parameter
+
+*Name*: Defines the Name of the Target. Each Target Name should be unique. First Letter shouldn't be a number. Don't use special characters.
+
+*Plane*: Defines the Target Plane in 3D Space. You can also plug in multiple Planes. Target Names will be named numerically based on Target Name Input.
+
+*Axis Configuration*: Defines the Axis Configuration of the Robot to reach the defined Target Plane. The range is 0 to 7.
+
+*** Usage
+
+*Simulation:* Plug a Target into the "/Inverse Kinematics Component/" to get the Robots Axis Values
+
+*Code Generation:* Plug a Target into a "/Action: Movement Component/" to define a Robot Movement
+
+[[https://ibb.co/dKpBRe]]
