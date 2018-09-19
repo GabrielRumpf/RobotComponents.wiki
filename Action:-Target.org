@@ -12,4 +12,6 @@
 
 *Code Generation:* Plug a Target into a "/Action: Movement Component/" to define a Robot Movement
 
-[[https://ibb.co/dKpBRe]]
+*** Examples
+
+*Screenshot:* [[https://ibb.co/dKpBRe]]
