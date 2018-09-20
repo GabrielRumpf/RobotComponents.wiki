@@ -16,19 +16,21 @@ Code Generation components are used to generate the actual RAPID Code for the AB
 
 ## Usage
 
-[Action: Code Line](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-CodeLine): Adds a Code Line to the RAPID Code.
+[Action: Code Line](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-CodeLine): Adds a Code Line to the RAPID Main Code.
 
-[Action: Comment](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Comment): Adds a Comment to RAPID Code.
+[Action: Comment](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Comment): Adds a Comment to RAPID Main Code.
 
 [Action: Set Robot Tool](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Set-Robot-Tool): Sets the tool of the robot in RAPID Base Code.
 
 [Action: Target](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Target): Sets a target for a movement.
 
-[Action: Movement](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Movement): Sets a movement for the robot in RAPID Code.
+[Action: Movement](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Movement): Sets a movement for the robot in RAPID Main Code.
 
-[Action: Timer](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Timer): Sets the duration between two actions, means between two lines in RAPID Code.
+[Action: Timer](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Timer): Sets the duration between two actions, means between two lines in RAPID Main Code.
 
-[Action: Digital Output](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Digital-Output): Changes the state of a digital output in the robot controller in RAPID Code.
+[Action: Digital Output](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Digital-Output): Changes the state of a digital output in the robot controller in RAPID Main Code.
+
+[Action: Auto Axis Configuration](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Auto-Axis-Configuration): Sets the axis configuration of the robot for all targets being automatically defined by Robot Studio in RAPID Main Code.
 
 [RAPID Generator](https://github.com/GabrielRumpf/RobotComponents/wiki/RAPID-Generator): Generates RAPID Main and Base Code for the robot.
 
