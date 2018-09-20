@@ -5,11 +5,11 @@ The "/Action: Target/" component is used to define a target for robot movement.
 
 ** Parameter
 
-*Name*: Defines the name of the target. Each target name should be unique. First letter shouldn't be a number. Don't use special characters.
+*Name*: Defines the name of the target based on a string value. Each target name should be unique. First letter shouldn't be a number. Don't use special characters.
 
-*Plane*: Defines the target plane in 3D space. You can also plug in multiple planes. Target names will be named numerically based on target name input.
+*Plane*: Defines the target plane in 3D space based on one or more Plane components. Target names will be named numerically based on target name input.
 
-*Axis Configuration*: Defines the axis configuration of the robot to reach the defined target plane. The range is 0 to 7.
+*Axis Configuration*: Defines the axis configuration of the robot to reach the defined target plane based on an integer value. The range is 0 to 7.
 
 
 ** Usage
