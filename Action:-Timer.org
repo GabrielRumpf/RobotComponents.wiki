@@ -1,0 +1,13 @@
+** Description
+
+Used to wait a given amount of time between two actions, means until the next line in RAPID Main Code is executed.
+
+** Parameter
+
+*Duration:* Defines the duration in seconds based on a double value.
+
+** Usage
+
+*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]:* Plug this component into the [[https://github.com/GabrielRumpf/RobotComponents/wiki/RAPID-Generator][RAPID Generator]] component to generate a single code line in the RAPID Main Code that defines an amount of time until the next code line is executed.
+
+** Examples
