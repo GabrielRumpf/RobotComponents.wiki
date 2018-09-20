@@ -1,6 +1,16 @@
 ** Description
 
+Creates the RAPID Main and Base Code for the robot controller from a given list of actions. 
+
 ** Parameter
+
+*Actions:* Defines code lines for RAPID Main and Base Code based on a list of ordered actions. All available action components can be found in the category [[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]. 
+
+*File Path:* Defines the location on your harddrive the RAPID Main and Base Code can be saved to as files based on a string value.
+
+*Save To File:* Saves the RAPID Main and Base Code to your defined File Path if boolean input is true.
+
+*RobotInfo:* Defines the robot the RAPID Main and Base Code is used for based on a [[https://github.com/GabrielRumpf/RobotComponents/wiki/RobotInfo][Robot Info]] component.
 
 ** Usage
 
