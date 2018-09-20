@@ -4,7 +4,7 @@ Defines a single code line in the RAPID Main Code.
 
 ** Parameter
 
-*Code:* Defines the content of the code line based on a Panel or string value.
+*Code:* Defines the content of the code line based on a Panel component or any other string value.
 
 ** Usage
 
