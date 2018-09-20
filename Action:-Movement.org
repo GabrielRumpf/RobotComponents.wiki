@@ -1,6 +1,15 @@
 ** Description
 
+Defines a linear or nonlinear movement based on an defined [[https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Target][Action: Target]] component and speed value.
+
 ** Parameter
+
+*Target:* Defines an [[https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Target][Action: Target]] for the robot movement.
+
+*MovementSpeed:* Defines the movement speed in mm/s for the robot movement. Values can be set to /5, 10, 20, 300, 40, 50, 60, 80, 100, 150, 200, 300, 400, 500, 600, 800, 1000, 1500, 2000, 2500, 3000, 4000, 5000, 6000, 7000/.
+
+*IsLinear:* Defines if the robot movement is linear or nonlinear. The robot movement is nonlinear by default.
+
 
 ** Usage
 
