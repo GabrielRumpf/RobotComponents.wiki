@@ -12,6 +12,7 @@ Code Generation components are used to generate the actual RAPID Code for the AB
 [Action: Movement](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Movement), 
 [Action: Timer](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Timer), 
 [Action: Digital Output](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Digital-Output), 
+[Action: Auto Axis Configuration](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Auto-Axis-Configuration), 
 [RAPID Generator](https://github.com/GabrielRumpf/RobotComponents/wiki/RAPID-Generator)**
 
 ## Usage
