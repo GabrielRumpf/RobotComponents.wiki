@@ -1,0 +1,15 @@
+** Description
+
+Sets the state of a digital output defined in the robot controller to true or false in RAPID Main Code.
+
+** Parameter
+
+*Name:* Defines the name of the digital output based on a Panel or any other string value.
+
+*isActive:* Defines the state of the digital output based on a boolean value.
+
+** Usage
+
+*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]:* Plug this component into the [[https://github.com/GabrielRumpf/RobotComponents/wiki/RAPID-Generator][RAPID Generator]] component to generate a single code line that changes the state of a defined digital output in the robot controller.
+
+** Examples
