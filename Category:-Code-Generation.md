@@ -27,7 +27,7 @@ Code Generation components are used to generate the actual RAPID Code for the AB
 
 **[Action: Movement](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Movement):** Sets a movement for the robot in RAPID Main Code.
 
-**[Action: Timer](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Timer):** Sets the duration between two actions, means between two lines in RAPID Main Code.
+**[Action: Timer](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Timer):** Used to wait a given amount of time between two actions, means until the next line in RAPID Main Code is executed.
 
 **[Action: Digital Output](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Digital-Output):** Changes the state of a digital output in the robot controller in RAPID Main Code.
 
