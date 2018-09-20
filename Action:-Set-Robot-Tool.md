@@ -1,7 +1,0 @@
-** Description
-
-** Parameter
-
-** Usage
-
-** Examples
