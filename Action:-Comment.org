@@ -4,7 +4,7 @@ Defines a single comment line in RAPID Main Code.
 
 ** Parameter
 
-*Text:* Defines the content of the comment based on a Panel component or string value.
+*Text:* Defines the content of the comment based on a Panel component or any other string value.
 
 ** Usage
 
