@@ -16,7 +16,7 @@ The "/Action: Target/" component is used to define a target for robot movement.
 
 *Simulation:* Plug the "/Action: Target/" component into the "/Inverse Kinematics/" component to get the robots axis Values. 
 
-*Code Generation:* Plug the "/Action: Target/" component into a "/Action: Movement/" component to define a robot movement.
+*Code Generation:* Plug the "/Action: Target/" component into a [[https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Movement]["/Action: Movement/"]] component to define a robot movement.
 
 
 *** Examples
