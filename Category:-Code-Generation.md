@@ -1,0 +1,36 @@
+## Description
+
+Code Generation components are used to generate the actual RAPID Code for the ABB Robot. 
+
+
+## Components
+
+[Action: Code Line](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-CodeLine), 
+[Action: Comment](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Comment), 
+[Action: Set Robot Tool](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Set-Robot-Tool), 
+[Action: Target](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Target), 
+[Action: Movement](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Movement), 
+[Action: Timer](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Timer), 
+[Action: Digital Output](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Digital-Output), 
+[RAPID Generator](https://github.com/GabrielRumpf/RobotComponents/wiki/RAPID-Generator)
+
+## Usage
+
+[Action: Code Line](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-CodeLine): Adds a Code Line to the RAPID Code.
+
+[Action: Comment](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Comment): Adds a Comment to RAPID Code.
+
+[Action: Set Robot Tool](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Set-Robot-Tool): Sets the tool of the robot in RAPID Base Code.
+
+[Action: Target](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Target): Sets a target for a movement.
+
+[Action: Movement](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Movement): Sets a movement for the robot in RAPID Code.
+
+[Action: Timer](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Timer): Sets the duration between two actions, means between two lines in RAPID Code.
+
+[Action: Digital Output](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Digital-Output): Changes the state of a digital output in the robot controller in RAPID Code.
+
+[RAPID Generator](https://github.com/GabrielRumpf/RobotComponents/wiki/RAPID-Generator): Generates RAPID Main and Base Code for the robot.
+
+
+## Examples
