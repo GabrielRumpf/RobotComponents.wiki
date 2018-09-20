@@ -1,7 +1,13 @@
 ** Description
 
+Defines a single code line in the RAPID Main Code.
+
 ** Parameter
 
+*Code:* Defines the content of the code line based on the input string value.
+
 ** Usage
+
+*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]:* Plug this component into the [[https://github.com/GabrielRumpf/RobotComponents/wiki/RAPID-Generator][RAPID Generator]] component to generate a single code line in the RAPID Main Code. An introduction to RAPID Programming can be found here: [[http://www.oamk.fi/~eeroko/Opetus/Tuotantoautomaatio/Robotiikka/Introduction_to_RAPID_3HAC029364-001_rev-_en.pdf][Introduction to RAPID]]
 
 ** Examples
