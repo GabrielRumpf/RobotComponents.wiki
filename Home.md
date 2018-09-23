@@ -7,4 +7,4 @@ RobotComponents uses the ABB PC SDK for real-time connection to ABB Robots, you 
 
 ## Categories
 
-**[Code Generation](https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation):** These components are used to generate the actual RAPID Main and Base Code for the ABB Robot. 
+**[Code Generation](https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation):** These components are used to generate the actual RAPID Main and Base Code for the ABB Robot Controller. 
