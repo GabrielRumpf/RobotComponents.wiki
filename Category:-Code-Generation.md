@@ -1,6 +1,6 @@
 ## Description
 
-Code Generation components are used to generate the actual RAPID Code for the ABB Robot. 
+Code Generation components are used to generate the RAPID Main and Base Code for the ABB Robot Controller.
 
 
 ## Components
