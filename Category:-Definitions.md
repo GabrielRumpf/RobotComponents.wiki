@@ -1,6 +1,6 @@
 ## Description
 
-Definition components are used to define Robots and Robot Tools.
+Definition components are used to define robots and robot tools.
 
 
 ## Components
