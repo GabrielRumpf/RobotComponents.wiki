@@ -12,3 +12,5 @@ RobotComponents uses the ABB PC SDK for real-time connection to ABB Robots, you 
 **[Controller Utility](https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Controller-Utility):** These components are used to build up a real-time connection to the ABB Robot Controller.
 
 **[Definitions](https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Definitions):** These components are used to define robots and robot tools.
+
+**[Simulation](https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Definitions):** These components are used to visually approximate the movement behavior of the robot before running the RAPID main and base code on the robot controller.
