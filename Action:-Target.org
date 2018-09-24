@@ -1,6 +1,6 @@
 ** Description
 
-This component is used to define a target for a robot movement instruction in simulation and code generation.
+This component is used to define a target for a robot [[https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Movement][Action: Movement]] in simulation and code generation.
 
 
 ** Input Parameter
