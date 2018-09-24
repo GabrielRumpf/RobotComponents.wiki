@@ -2,11 +2,11 @@
 
 Connects to a virtual or real ABB IRC5 Controller to extract data from it.
 
-** Parameter
+** Input Parameter
 
 *Update:* The connection to the ABB IRC5 Controller will be constantly updated if set to true. This is needed for real-time communication.
 
-** Output
+** Output Parameter
 
 *RobotController:* Contains information about the connected ABB IRC5 Controller.
 
