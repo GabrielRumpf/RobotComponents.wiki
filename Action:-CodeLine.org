@@ -8,7 +8,7 @@ Defines a single code line in the RAPID Main Code.
 
 ** Output Parameter
 
-*Code Line:* Contains the defined RAPID code robot instructions.
+*Code Line:* Contains the defined RAPID code robot instructions as an Action for code generation.
 
 ** Usage
 
