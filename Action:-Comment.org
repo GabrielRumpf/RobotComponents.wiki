@@ -2,12 +2,16 @@
 
 Defines a single comment line in RAPID Main Code.
 
-** Parameter
+** Input Parameter
 
 *Text:* Defines the content of the comment based on a Panel component or any other string value.
 
+** Output Parameter
+
+*Comment:* Contains the defined comment text based on the Text input of this component as an Action for code generation.
+
 ** Usage
 
-*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]:* Plug this component into the [[https://github.com/GabrielRumpf/RobotComponents/wiki/RAPID-Generator][RAPID Generator]] component to generate a single comment line in the RAPID Main Code.
+*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]:* Plug the Comment output of this component into the action input of the [[https://github.com/GabrielRumpf/RobotComponents/wiki/RAPID-Generator][RAPID Generator]] component to generate a single comment line in the RAPID main code.
 
 ** Examples
