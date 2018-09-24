@@ -4,7 +4,7 @@ Connects to a virtual or real ABB IRC5 Controller to extract data from it.
 
 ** Parameter
 
-*Update:* If set to true the connection to the ABB IRC5 Controller will be constantly updated. This is needed for real-time communication.
+*Update:* The connection to the ABB IRC5 Controller will be constantly updated if set to true. This is needed for real-time communication.
 
 ** Output
 
