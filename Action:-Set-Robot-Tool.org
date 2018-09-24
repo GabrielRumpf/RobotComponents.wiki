@@ -1,5 +1,5 @@
 ** Description
-Sets the current robot tool of the ABB robot in RAPID base code generation.
+This component sets the current robot tool of the ABB robot for RAPID base code generation.
 
 ** Input Parameter
 
