@@ -1,0 +1,29 @@
+** Description
+
+Establish a remote connection with the controller to upload an run RAPID code directly on a virtual or real ABB IRC5 robot controller.
+
+** Input Parameter
+
+*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Get-Controller][Robot Controller]]:* Defines the ABB IRC5 robot controller to establish the remote connection.
+
+*Connect:* The real-time connection to the defined ABB IRC5 robot controller is established if set to true.
+
+*Upload:* The defined RAPID main and base code is uploaded to the defined ABB IRC5 robot controller if set to true.
+
+*Run:* Runs the RAPID code on the defined ABB IRC5 robot controller if set to true.
+
+*Stop:* Pauses the running RAPID program on the defined ABB IRC5 robot controller if set to true.
+
+*[[https://github.com/GabrielRumpf/RobotComponents/wiki/RAPID-Generator][Main Code]]:* Defines the RAPID main code.
+
+*[[https://github.com/GabrielRumpf/RobotComponents/wiki/RAPID-Generator][Base Code]]:* Defines the RAPID base code.
+
+** Output Parameter
+
+*Status:* Contains information about the status of the defined ABB IRC5 robot controller.
+
+** Usage
+
+*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Controller-Utility][Controller Utility]]:* Establish a remote connection with the controller to upload an run RAPID code directly on a virtual or real ABB IRC5 robot controller.
+
+** Examples
