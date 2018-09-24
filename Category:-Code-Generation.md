@@ -1,39 +1,38 @@
 ## Description
 
-Code Generation components are used to generate the RAPID Main and Base Code for the ABB Robot Controller.
-
+Code Generation components are used to generate the RAPID main and base Code for a virtual or real ABB IRC5 robot controller.
 
 ## Components
 
-**[Forward Kinematics](https://github.com/GabrielRumpf/RobotComponents/wiki/Forward-Kinematics), 
-[Inverse Kinematics](https://github.com/GabrielRumpf/RobotComponents/wiki/Inverse-Kinematics), 
-[Action: Set Robot Tool](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Set-Robot-Tool), 
+**[Action: Set Robot Tool](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Set-Robot-Tool), 
 [Action: Target](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Target), 
 [Action: Movement](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Movement), 
 [Action: Timer](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Timer), 
 [Action: Digital Output](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Digital-Output), 
-[Action: Auto Axis Configuration](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Auto-Axis-Configuration), 
+[Action: Auto Axis Configuration](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Auto-Axis-Configuration),
+[Action: Code Line](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-CodeLine), 
+[Action: Comment](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Comment), 
 [RAPID Generator](https://github.com/GabrielRumpf/RobotComponents/wiki/RAPID-Generator)**
 
 ## Usage
 
-**[Action: Code Line](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-CodeLine):** Adds a Code Line to the RAPID Main Code.
+**[Action: Set Robot Tool](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Set-Robot-Tool):** Defines and sets the tool of the ABB robot for RAPIC base code generation.
 
-**[Action: Comment](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Comment):** Adds a Comment to RAPID Main Code.
+**[Action: Target](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Target):** Defines a target for a [Action: Movement](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Movement).
 
-**[Action: Set Robot Tool](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Set-Robot-Tool):** Sets the tool of the robot in RAPID Base Code.
+**[Action: Movement](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Movement):** Defines a movement instruction for simulation and RAPID main code generation.
 
-**[Action: Target](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Target):** Sets a target for a movement.
+**[Action: Timer](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Timer):** Defines a given amount of time between two robot instructions for RAPID main code generation.
 
-**[Action: Movement](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Movement):** Sets a movement for the robot in RAPID Main Code.
+**[Action: Digital Output](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Digital-Output):** Defines the state of a digital output of the robot controller for RAPID main code generation.
 
-**[Action: Timer](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Timer):** Used to wait a given amount of time between two actions, means until the next line in RAPID Main Code is executed.
+**[Action: Auto Axis Configuration](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Auto-Axis-Configuration):** Sets the axis configuration of the robot for all targets being automatically defined for RAPID main code generation.
 
-**[Action: Digital Output](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Digital-Output):** Changes the state of a digital output in the robot controller in RAPID Main Code.
+**[Action: Code Line](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-CodeLine):** Defines manually a code line for for RAPID main code generation.
 
-**[Action: Auto Axis Configuration](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Auto-Axis-Configuration):** Sets the axis configuration of the robot for all targets being automatically defined by Robot Studio in RAPID Main Code.
+**[Action: Comment](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Comment):** Defines a comment for RAPID main code generation.
 
-**[RAPID Generator](https://github.com/GabrielRumpf/RobotComponents/wiki/RAPID-Generator):** Generates RAPID Main and Base Code for the robot.
+**[RAPID Generator](https://github.com/GabrielRumpf/RobotComponents/wiki/RAPID-Generator):** Generates the RAPID main and base code for the ABB IRC5 robot controller from all input Actions.
 
 
 ## Examples
