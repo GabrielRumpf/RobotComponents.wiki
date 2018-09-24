@@ -15,7 +15,7 @@ Controller Utility components are used to build up a real-time connection to the
 
 ## Usage
 
-**[Get Controller](https://github.com/GabrielRumpf/RobotComponents/wiki/Get-Controller):** Connects to a virtual or real ABB IRC5 Controller to get data from it.
+**[Get Controller](https://github.com/GabrielRumpf/RobotComponents/wiki/Get-Controller):** Connects to a virtual or real ABB IRC5 Controller to extract data from it.
 
 **[Remote Connection](https://github.com/GabrielRumpf/RobotComponents/wiki/Remote-Connection):** Establish a remote connection with the controller to upload an run RAPID code directly on a virtual or real ABB IRC5 Controller.
 
