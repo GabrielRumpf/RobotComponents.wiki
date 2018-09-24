@@ -8,7 +8,7 @@ Connects to a virtual or real ABB IRC5 Controller to extract data from it.
 
 ** Output Parameter
 
-*RobotController:* Contains information about the connected ABB IRC5 Controller.
+*Robot Controller:* Contains information about the connected ABB IRC5 Controller.
 
 ** Usage
 
