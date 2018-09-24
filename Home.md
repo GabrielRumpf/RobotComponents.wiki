@@ -16,3 +16,5 @@ RobotComponents uses the ABB PC SDK for real-time connection to ABB Robots, you 
 **[Definitions](https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Definitions):** These components are used to define robots and robot tools which are needed for [Code Generation](https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation) and [Simulation](https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Simulation).
 
 **[Utility](https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Utility):** These components support other component categories with extra functionality.
+
+## Example Files
