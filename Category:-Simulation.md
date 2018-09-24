@@ -2,6 +2,10 @@
 
 Simulation components are used to visually approximate the movement behavior of the robot before running the RAPID main and base code on the robot controller.
 
+## Functionality 
+
+To simulate the robot movement path all Actions from [Category: Code Generation](https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation) can be simply plugged into the [Path Generator](https://github.com/GabrielRumpf/RobotComponents/wiki/Path-Generator) component which also generates corresponding axis values for every path position. Note that every action except [Movement](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Movement) Actions will be ignored. The [Inverse Kinematics](https://github.com/GabrielRumpf/RobotComponents/wiki/Inverse-Kinematics) component can be used additionally to calculate the axis values for a specific [Target](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Target). To visualize the robot geometry inside of Rhino the [Forward Kinematics](https://github.com/GabrielRumpf/RobotComponents/wiki/Forward-Kinematics) component can be used by feeding in any axis values. 
+
 ## Components
 
 **[Forward Kinematics](https://github.com/GabrielRumpf/RobotComponents/wiki/Forward-Kinematics), 
