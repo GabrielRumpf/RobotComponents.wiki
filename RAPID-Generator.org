@@ -10,7 +10,7 @@ Creates the RAPID Main and Base Code for the robot controller from a given list 
 
 *Save To File:* Saves the RAPID Main and Base Code to your defined File Path if the boolean input is true.
 
-*RobotInfo:* Defines the robot the RAPID Main and Base Code is used for based on a [[https://github.com/GabrielRumpf/RobotComponents/wiki/RobotInfo][Robot Info]] component.
+*RobotInfo:* Defines the robot based on a [[https://github.com/GabrielRumpf/RobotComponents/wiki/RobotInfo][Robot Info]] component.
 
 ** Usage
 
