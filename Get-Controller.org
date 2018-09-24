@@ -8,10 +8,10 @@ Connects to a virtual or real ABB IRC5 Controller.
 
 ** Output
 
-*RobotController:* Can be pluged into Get Axis Value
+*RobotController:* Contains information about the connected ABB IRC5 Controller.
 
 ** Usage
 
-*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Controller-Utility][Controller Utility]]:* This component is used to get different information from a virtual or real ABB IRC5 Controller.
+*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Controller-Utility][Controller Utility]]:* This component is used to get different information from a virtual or real ABB IRC5 Controller. Can be plugged into following components: [[https://github.com/GabrielRumpf/RobotComponents/wiki/Get-Axis-Values][Get Axis Values]], [[https://github.com/GabrielRumpf/RobotComponents/wiki/Get-Digital-Input][Get Digital Input]], [[https://github.com/GabrielRumpf/RobotComponents/wiki/Get-Digital-Output][Get Digital Output]],  [[https://github.com/GabrielRumpf/RobotComponents/wiki/Remote-Connection][Remote Connection]].
 
 ** Examples
