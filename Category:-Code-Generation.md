@@ -5,8 +5,8 @@ Code Generation components are used to generate the RAPID Main and Base Code for
 
 ## Components
 
-**[Action: Code Line](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-CodeLine), 
-[Action: Comment](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Comment), 
+**[Forward Kinematics](https://github.com/GabrielRumpf/RobotComponents/wiki/Forward-Kinematics), 
+[Inverse Kinematics](https://github.com/GabrielRumpf/RobotComponents/wiki/Inverse-Kinematics), 
 [Action: Set Robot Tool](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Set-Robot-Tool), 
 [Action: Target](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Target), 
 [Action: Movement](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Movement), 
