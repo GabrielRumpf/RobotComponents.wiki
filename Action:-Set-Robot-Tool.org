@@ -1,13 +1,17 @@
 ** Description
-Sets the current robot tool in RAPID Main Code based on defined robot tool in RAPID Base Code.
+Sets the current robot tool of the ABB robot in RAPID base code generation.
 
-** Parameter
+** Input Parameter
 
-*RobotTool:* Defines the robot tool based on a [[https://github.com/GabrielRumpf/RobotComponents/wiki/Robot-Tool-From-Planes][Robot Tool From Planes]] or [[https://github.com/GabrielRumpf/RobotComponents/wiki/Robot-Tool-From-Data][Robot Tools From Data]] component.
+*Robot Tool:* Defines the robot tool based on the output of a [[https://github.com/GabrielRumpf/RobotComponents/wiki/Robot-Tool-From-Planes][Robot Tool From Planes]] or [[https://github.com/GabrielRumpf/RobotComponents/wiki/Robot-Tool-From-Data][Robot Tools From Data]] component.
+
+** Output Parameter
+
+*Set Robot Tool:* Contains the instruction to change the robot tool to the defined robot tool in RAPID main code as an Action for code generation.
 
 ** Usage
 
-*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]:* Plug this component into the [[https://github.com/GabrielRumpf/RobotComponents/wiki/RAPID-Generator][RAPID Generator]] component to generate a single code line in the RAPID Main Code that sets the currently used robot tool. The currently used robot tool should be defined in RAPID Base Code. This is done automatically when creating a [[https://github.com/GabrielRumpf/RobotComponents/wiki/Robot-Tool-From-Planes][Robot Tool From Planes]] or [[https://github.com/GabrielRumpf/RobotComponents/wiki/Robot-Tool-From-Data][Robot Tools From Data]] component. Each robot tool name needs to be unique.
+*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]:* Plug the Set Robot Tool output of this component into the [[https://github.com/GabrielRumpf/RobotComponents/wiki/RAPID-Generator][RAPID Generator]] component to generate a single code line in the RAPID main code that sets the currently used robot tool. The currently used robot tool should be defined in RAPID base code. This is done automatically when creating a [[https://github.com/GabrielRumpf/RobotComponents/wiki/Robot-Tool-From-Planes][Robot Tool From Planes]] or [[https://github.com/GabrielRumpf/RobotComponents/wiki/Robot-Tool-From-Data][Robot Tools From Data]] component. Each robot tool name needs to be unique.
 
 
 ** Examples
