@@ -1,6 +1,6 @@
 ** Description
 
-Connects to a virtual or real ABB IRC5 Controller.
+Connects to a virtual or real ABB IRC5 Controller to get data from it.
 
 ** Parameter
 
