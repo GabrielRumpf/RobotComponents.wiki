@@ -5,7 +5,7 @@ This component is used to define a target for a robot [[https://github.com/Gabri
 
 ** Input Parameter
 
-*Name*: Defines the name of the target based on a string value. Each target name should be unique. First letter shouldn't be a number. Don't use special characters.
+*Name*: Defines the name of the target based on a string value. Each target name should be unique. The first letter shouldn't be a number. Don't use special characters.
 
 *Plane*: Defines the target plane in 3D space based on one or more Plane components. Target names will be named numerically based on target name input.
 
@@ -13,7 +13,7 @@ This component is used to define a target for a robot [[https://github.com/Gabri
 
 ** Output Parameter
 
-*Target*: Contains the defined target information as an action for code generation.
+*Target*: Contains the defined target information as an action for RAPID main code generation.
 
 ** Usage
 
