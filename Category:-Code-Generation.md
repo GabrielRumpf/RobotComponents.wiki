@@ -20,7 +20,7 @@ All Action components can be plugged into the Code Generator component which gen
 
 ## Usage
 
-**[Action: Set Robot Tool](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Set-Robot-Tool):** Defines and sets the tool of the ABB robot for RAPIC base code generation.
+**[Action: Set Robot Tool](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Set-Robot-Tool):** Sets the cuurent robot tool of the ABB robot in RAPID base code generation.
 
 **[Action: Target](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Target):** Defines a target for a [Action: Movement](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Movement).
 
