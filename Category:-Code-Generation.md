@@ -36,7 +36,7 @@ All Action components can be plugged into the Code Generator component which gen
 
 **[Action: Comment](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Comment):** Defines a comment for RAPID main code generation.
 
-**[RAPID Generator](https://github.com/GabrielRumpf/RobotComponents/wiki/RAPID-Generator):** Generates the RAPID main and base code for the ABB IRC5 robot controller from all input Actions.
+**[RAPID Generator](https://github.com/GabrielRumpf/RobotComponents/wiki/RAPID-Generator):** Generates the RAPID main and base code for the ABB IRC5 robot controller from a list of Actions.
 
 
 ## Examples
