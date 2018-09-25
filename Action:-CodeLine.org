@@ -1,6 +1,6 @@
 ** Description
 
-[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]: Defines a single code line in the RAPID Main Code.
+[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]: This component defines manually an instruction for RAPID main code generation.
 
 ** Input Parameter
 
