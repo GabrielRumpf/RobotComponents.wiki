@@ -6,7 +6,7 @@
 
 *Name*: Defines the robot tool name base on a Panel or any other string value. This name must be unique and shouldn't start with a number or use special characters.
 
-*Mesh*: Defines the robot tool mesh based on a list of meshes. 
+*Mesh*: Defines the robot tool mesh based on a mesh. 
 
 *Translation X*: Defines the X Translation of the end-effector based on a double value.
 
