@@ -1,6 +1,6 @@
 ** Description
 
-Defines an instruction to set the axis configuration of the robot automatically in RAPID main code generation.
+[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]: Defines an instruction to set the axis configuration of the robot automatically in RAPID main code generation.
 
 ** Input Parameter
 
