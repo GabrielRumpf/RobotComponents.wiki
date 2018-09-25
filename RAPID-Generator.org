@@ -8,7 +8,7 @@ Creates the RAPID Main and Base Code for the robot controller from a given list 
 
 *File Path:* Defines the location on your hard drive the RAPID Main and Base Code can be saved to as files based on a string value.
 
-*Save To File:* Saves the RAPID Main and Base Code to your defined File Path if the boolean input is true.
+*Save To File:* Saves the RAPID Main and Base Code to your defined File Path if set to true.
 
 *RobotInfo:* Defines the robot based on a [[https://github.com/GabrielRumpf/RobotComponents/wiki/RobotInfo][Robot Info]] component.
 
@@ -20,6 +20,6 @@ Creates the RAPID Main and Base Code for the robot controller from a given list 
 
 ** Usage
 
-*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Controller-Utility][Controller Utility]]:* The generated RAPID main and base code can be send to a virtual or real ABB IRC5 robot controller manually or by using the [[https://github.com/GabrielRumpf/RobotComponents/wiki/Remote-Connection][Remote Connection]] component.
+*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Controller-Utility][Controller Utility]]:* The generated RAPID main and base code can be sent to a virtual or real ABB IRC5 robot controller manually or by using the [[https://github.com/GabrielRumpf/RobotComponents/wiki/Remote-Connection][Remote Connection]] component.
 
 ** Examples
