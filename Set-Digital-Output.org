@@ -1,6 +1,6 @@
 ** Description
 
-This component changes the signal of a defined digital output from an ABB IRC5 robot controller.
+[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Controller-Utility][Controller Utility]]: This component changes the signal of a defined digital output from an ABB IRC5 robot controller.
 
 ** Input Parameter
 
