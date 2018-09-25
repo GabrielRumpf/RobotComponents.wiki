@@ -29,7 +29,7 @@
 
 ** Usage
 
-*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Definitions][Definitions]]:* Plug the Robot Tool output of this component into the Robot Tool input of a [[https://github.com/GabrielRumpf/RobotComponents/wiki/ABB_IRB-1200-7-0.7][ABB_IRB-1200-7-0.7]] or any other [[https://github.com/GabrielRumpf/RobotComponents/wiki/Robot-Info][Robot Info]] component.
+*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Definitions][Definitions]]:* Plug the Robot Tool output of this component into the Robot Tool input of a [[https://github.com/GabrielRumpf/RobotComponents/wiki/ABB_IRB-1200-7-0.7][ABB_IRB-1200-7-0.7]] or any other [[https://github.com/GabrielRumpf/RobotComponents/wiki/Robot-Info][Robot Info]] component. The robot tool will be mounted to the mounting frame of the robot.
 
 *[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]:* Plug the Robot Tool output of this component into the Robot Tool input of a [[https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Set-Robot-Tool][Action: Set Robot Tool]] component to define an instruction for RAPID base code generation that defines the currently used robot tool.
 
