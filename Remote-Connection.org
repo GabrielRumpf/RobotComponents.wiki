@@ -1,6 +1,6 @@
 ** Description
 
-Establish a remote connection with the controller to upload an run RAPID code directly on a virtual or real ABB IRC5 robot controller.
+[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Controller-Utility][Controller Utility]]: Establish a remote connection with the controller to upload an run RAPID code directly on a virtual or real ABB IRC5 robot controller.
 
 ** Input Parameter
 
