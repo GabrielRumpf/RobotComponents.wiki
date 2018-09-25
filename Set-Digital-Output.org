@@ -1,0 +1,19 @@
+** Description
+
+This component changes the signal of a defined digital output from an ABB IRC5 robot controller.
+
+** Input Parameter
+
+*Signal:* Defines the signal of a digital output from the ABB IRC5 robot controller. A signal of a digital output can be defined by using the [[https://github.com/GabrielRumpf/RobotComponents/wiki/Get-Digital-Output][Get Digital Output]] component.
+
+*Signal Value:* Sets the signal value based on  a boolean value.
+
+** Output Parameter
+
+*Signal:* Outputs the signal of the defined digital output with all changes made.
+
+** Usage
+
+*General:* Change the state of a defined digital output of an ABB IRC5 robot controller by using this component.
+
+** Examples
