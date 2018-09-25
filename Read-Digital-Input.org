@@ -1,0 +1,18 @@
+** Description
+
+This component gets the value of a defined digital input signal from the ABB IRC5 robot controller.
+
+** Input Parameter
+
+*Signal:* Defines the signal of a digital input from the ABB IRC5 robot controller. A signal of a digital input can be defined by using the [[https://github.com/GabrielRumpf/RobotComponents/wiki/Get-Digital-Input][Get Digital Input]] component.
+
+** Output Parameter
+
+*Value:* The digital input is active if the output is true and inactive if the output is false.
+
+** Usage
+
+*General:* Get the value of a defined digital input signal.
+
+
+** Examples
