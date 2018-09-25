@@ -1,0 +1,19 @@
+** Description
+
+This component gets the signal of a defined digital output from an ABB IRC5 robot controller.
+
+** Input Parameter
+
+*Robot Controller:* Defines the ABB IRC5 robot controller. A virtual or real ABB IRC5 robot controller can be defined by using the [[https://github.com/GabrielRumpf/RobotComponents/wiki/Get-Controller][Get Controller]] component.
+
+*IO Name:* Defines the name of the digital output based on a string value. This needs to be the same name as defined in the ABB IRC5 robot controller. 
+
+** Output Parameter
+
+*Signal:* Contains information on the signal of the defined digital output from the ABB IRC5 robot controller.
+
+** Usage
+
+*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Controller-Utility][Controller Utility]]:* The Signal Output of this component can be plugged into the Signal input of a [[https://github.com/GabrielRumpf/RobotComponents/wiki/Set-Digital-Output][Set Digital Output]] component to change the value of the digital output signal.
+
+** Examples
