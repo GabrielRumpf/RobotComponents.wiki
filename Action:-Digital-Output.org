@@ -1,6 +1,6 @@
 ** Description
 
-This component defines an instruction to change the state of a digital output of the robot controller in RAPID main code generation.
+[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]:  This component defines an instruction to change the state of a digital output of the robot controller in RAPID main code generation.
 
 ** Input Parameter
 
