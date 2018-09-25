@@ -14,11 +14,11 @@ To simulate the robot movement path all Actions from [Category: Code Generation]
 
 ## Usage
 
-**[Forward Kinematics](https://github.com/GabrielRumpf/RobotComponents/wiki/Forward-Kinematics):**
+**[Forward Kinematics](https://github.com/GabrielRumpf/RobotComponents/wiki/Forward-Kinematics):** Computes the position of the end-effector of a defined ABB robot based on a set of given axis values. It can be also used for visualizing the robot mesh inside of Rhino.
 
-**[Inverse Kinematics](https://github.com/GabrielRumpf/RobotComponents/wiki/Inverse-Kinematics):**
+**[Inverse Kinematics](https://github.com/GabrielRumpf/RobotComponents/wiki/Inverse-Kinematics):** Computes the axis values for a defined ABB robot  based on an [Action: Target](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Target).
 
-**[Path Generator](https://github.com/GabrielRumpf/RobotComponents/wiki/Path-Generator):**
+**[Path Generator](https://github.com/GabrielRumpf/RobotComponents/wiki/Path-Generator):** Generates and displays the movement path for a defined ABB robot based on a list of [Actions](https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation).
 
 
 ## Examples
