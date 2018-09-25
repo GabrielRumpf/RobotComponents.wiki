@@ -26,13 +26,13 @@ All Action components can be plugged into the Code Generator component which gen
 
 **[Action: Movement](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Movement):** Defines a movement instruction for simulation and RAPID main code generation.
 
-**[Action: Timer](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Timer):** Defines a given amount of time between two robot instructions for RAPID main code generation.
+**[Action: Timer](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Timer):** Defines an instruction to wait a given amount of time between two other robot instructions for RAPID main code generation.
 
-**[Action: Digital Output](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Digital-Output):** Defines the state of a digital output of the robot controller for RAPID main code generation.
+**[Action: Digital Output](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Digital-Output):** Defines an instruction to change the state of a digital output of the robot controller for RAPID main code generation.
 
-**[Action: Auto Axis Configuration](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Auto-Axis-Configuration):** Sets the axis configuration of the robot for all targets being automatically defined for RAPID main code generation.
+**[Action: Auto Axis Configuration](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Auto-Axis-Configuration):** Defines an instruction to set the axis configuration of the robot automatically for RAPID main code generation.
 
-**[Action: Code Line](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-CodeLine):** Defines manually a code line for for RAPID main code generation.
+**[Action: Code Line](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-CodeLine):** Defines manually an instruction for RAPID main code generation.
 
 **[Action: Comment](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Comment):** Defines a comment for RAPID main code generation.
 
