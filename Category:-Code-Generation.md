@@ -24,7 +24,7 @@ All Action components can be plugged into the Code Generator component which gen
 
 **[Action: Target](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Target):** Defines a target for an [Action: Movement](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Movement) or [Inverse Kinematics](https://github.com/GabrielRumpf/RobotComponents/wiki/Inverse-Kinematics) component.
 
-**[Action: Movement](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Movement):** Defines a movement instruction for simulation and RAPID main code generation.
+**[Action: Movement](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Movement):** Defines a linear or nonlinear movement instruction for simulation and RAPID main code generation.
 
 **[Action: Timer](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Timer):** Defines an instruction to wait a given amount of time between two other robot instructions for RAPID main code generation.
 
