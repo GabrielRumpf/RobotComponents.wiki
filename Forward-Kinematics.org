@@ -1,0 +1,24 @@
+** Description
+
+[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Simulation][Simulation]]: This component computes the position of the end-effector of a defined ABB robot based on a set of given axis values. It can be also used for visualizing the robot mesh inside of Rhino. 
+
+** Input Parameter
+
+*Robot Info*: Defines the robot based on a [[https://github.com/GabrielRumpf/RobotComponents/wiki/RobotInfo][Robot Info]] component.
+
+*Axis Values*: Defines the current robot axis values based on a list of doubles.
+
+
+** Output Parameter
+
+*Robot Mesh*: Contains the robot mesh information which is displayed inside of Rhino. Note: Display errors can be fixed by creating a rectangle around and above the robot inside of Rhino like shown [[https://ibb.co/h7aSwp][here]].
+
+** Usage
+
+*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Simulation][Simulation]]:* Visualize a defined robot based on a given list of axis values. The robot mesh will be colored red if any axis values are invalid.
+
+*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]:* Plug the End Plane output of this component into the Plane input of the [[https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Target][Action: Target]] component to define a robot target.
+
+
+** Examples
+
