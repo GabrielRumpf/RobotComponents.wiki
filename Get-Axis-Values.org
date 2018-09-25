@@ -12,6 +12,6 @@ This component gets the current robot axis values from an ABB IRC5 robot control
 
 ** Usage
 
-*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Simulation][Simulation]]:* The Axis Values output of this component can be plugged into the Axis Values input of a [[https://github.com/GabrielRumpf/RobotComponents/wiki/Forward-Kinematics][Forward Kinematics]] component to visualize the robot geometry inside of Rhino or calculate the robots end plane.
+*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Simulation][Simulation]]:* The Axis Values output of this component can be plugged into the Axis Values input of a [[https://github.com/GabrielRumpf/RobotComponents/wiki/Forward-Kinematics][Forward Kinematics]] component to visualize the robot geometry inside of Rhino or calculate the robots end plane. That end plane could then be used to define a [[https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Target][Action: Target]] for RAPID main code generation.
 
 ** Examples
