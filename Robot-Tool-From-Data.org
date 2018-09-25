@@ -8,17 +8,17 @@
 
 *Mesh*: Defines the robot tool mesh based on a mesh. 
 
-*Translation X*: Defines the X Translation of the effector based on a double value.
+*Translation X*: Defines the X Translation of the robot tool effector based on a double value.
 
-*Translation Y*:  Defines the Y Translation of the effector based on a double value. 
+*Translation Y*:  Defines the Y Translation of the robot tool effector based on a double value. 
 
-*Translation Z*: Defines the Z Translation of the effector based on a double value. 
+*Translation Z*: Defines the Z Translation of the robot tool effector based on a double value. 
 
-*Rotation X*: Defines the X Rotation of the effector based on a double value.
+*Rotation X*: Defines the X Rotation of the robot tool effector based on a double value.
 
-*Rotation Y*: Defines the Y Rotation of the effector based on a double value.
+*Rotation Y*: Defines the Y Rotation of the robot tool effector based on a double value.
 
-*Rotation Z*: Defines the Z Rotation of the effector based on a double value.
+*Rotation Z*: Defines the Z Rotation of the robot tool effector based on a double value.
 
 
 ** Output Parameter
