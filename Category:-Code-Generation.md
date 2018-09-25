@@ -22,7 +22,7 @@ All Action components can be plugged into the Code Generator component which gen
 
 **[Action: Set Robot Tool](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Set-Robot-Tool):** Defines an instruction to change the current robot tool of the ABB robot for RAPID base code generation.
 
-**[Action: Target](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Target):** Defines a target for a [Action: Movement](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Movement).
+**[Action: Target](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Target):** Defines a target for an [Action: Movement](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Movement) or [Inverse Kinematics](https://github.com/GabrielRumpf/RobotComponents/wiki/Inverse-Kinematics) component.
 
 **[Action: Movement](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Movement):** Defines a movement instruction for simulation and RAPID main code generation.
 
