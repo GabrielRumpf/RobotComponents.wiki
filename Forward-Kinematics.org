@@ -17,7 +17,7 @@
 
 ** Usage
 
-*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Simulation][Simulation]]:* Visualize a defined robot based on a given list of axis values. The robot mesh will be colored red if any axis values are invalid. Note: Display errors can be fixed by creating a rectangle around and above the robot inside of Rhino like shown [[https://ibb.co/h7aSwp][here]
+*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Simulation][Simulation]]:* Visualize a defined robot based on a given list of axis values. The robot mesh will be colored red if any axis values are invalid. Note: Display errors can be fixed by creating a rectangle around and above the robot inside of Rhino like shown [[https://ibb.co/h7aSwp][here]].
 
 *[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]:* Plug the End Plane output of this component into the Plane input of the [[https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Target][Action: Target]] component to define a robot target.
 
