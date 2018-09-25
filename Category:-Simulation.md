@@ -18,7 +18,7 @@ To simulate the robot movement path all Actions from [Category: Code Generation]
 
 **[Inverse Kinematics](https://github.com/GabrielRumpf/RobotComponents/wiki/Inverse-Kinematics):** Computes the axis values for a defined ABB robot  based on an [Action: Target](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Target).
 
-**[Path Generator](https://github.com/GabrielRumpf/RobotComponents/wiki/Path-Generator):** Generates and displays the movement path for a defined ABB robot based on a list of [Actions](https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation). It can be also used for visually simulating the robot movement inside of Rhino.
+**[Path Generator](https://github.com/GabrielRumpf/RobotComponents/wiki/Path-Generator):** Generates and displays the movement path for a defined ABB robot based on a list of [Actions](https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation). It can be also used for visually simulating the robot movement inside of Rhino by using the [Forward Kinematics](https://github.com/GabrielRumpf/RobotComponents/wiki/Forward-Kinematics) component.
 
 
 ## Examples
