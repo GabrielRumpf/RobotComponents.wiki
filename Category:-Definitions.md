@@ -22,7 +22,7 @@ Definition components are used to define robots and robot tools for [Code Genera
 
 **[Robot Tool From Data](https://github.com/GabrielRumpf/RobotComponents/wiki/Robot-Tool-From-Data):** Defines a robot tool based on translation and rotation values.
 
-**[Robot Tool From Planes](https://github.com/GabrielRumpf/RobotComponents/wiki/Robot-Tool-From-Planes):** Generates a robot tool based on attachment and end-effector planes. 
+**[Robot Tool From Planes](https://github.com/GabrielRumpf/RobotComponents/wiki/Robot-Tool-From-Planes):** Generates a robot tool based on attachment and effector planes. 
 
 
 ## Examples
