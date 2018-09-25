@@ -4,9 +4,9 @@
 
 ** Input Parameter
 
-*Name*: Defines the robot name base on a Panel or any other string value. This name must be unique and shouldn't start with a number or use special characters.
+*Name*: Defines the robot tool name base on a Panel or any other string value. This name must be unique and shouldn't start with a number or use special characters.
 
-*Mesh*: Defines the robot mesh based on a list of meshes. 
+*Mesh*: Defines the robot tool mesh based on a list of meshes. 
 
 *Translation X*: Defines the X Translation of the end-effector based on a double value.
 
@@ -31,7 +31,7 @@
 
 *[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Definitions][Definitions]]:* Plug the Robot Tool output of this component into the Robot Tool input of a [[https://github.com/GabrielRumpf/RobotComponents/wiki/ABB_IRB-1200-7-0.7][ABB_IRB-1200-7-0.7]] or any other [[https://github.com/GabrielRumpf/RobotComponents/wiki/Robot-Info][Robot Info]] component.
 
-*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]:* Plug the Robot Tool output of this component into the Robot Tool input of a [[https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Set-Robot-Tool][Action: Set Robot Tool]] component to define an instruction for RAPID base code generation that defines the current used robot tool.
+*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]:* Plug the Robot Tool output of this component into the Robot Tool input of a [[https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Set-Robot-Tool][Action: Set Robot Tool]] component to define an instruction for RAPID base code generation that defines the currently used robot tool.
 
 ** Examples
 
