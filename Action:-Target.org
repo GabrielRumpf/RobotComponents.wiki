@@ -13,7 +13,7 @@ This component is used to define a target for a robot [[https://github.com/Gabri
 
 ** Output Parameter
 
-*Target*: Contains the defined target information as an action for RAPID main code generation.
+*Target*: Contains the defined target information as an Action for RAPID main code generation.
 
 ** Usage
 
