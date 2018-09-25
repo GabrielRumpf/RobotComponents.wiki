@@ -24,9 +24,9 @@ The [Get Controller](https://github.com/GabrielRumpf/RobotComponents/wiki/Get-Co
 
 **[Get Axis Values](https://github.com/GabrielRumpf/RobotComponents/wiki/Get-Axis-Values):** Get the current robot axis values from the ABB IRC5 robot controller.
 
-**[Get Digital Input](https://github.com/GabrielRumpf/RobotComponents/wiki/Get-Digital-Input):** Get a digital input from the ABB IRC5 robot controller
+**[Get Digital Input](https://github.com/GabrielRumpf/RobotComponents/wiki/Get-Digital-Input):** Get a digital input from the ABB IRC5 robot controller.
  
-**[Read Digital Input](https://github.com/GabrielRumpf/RobotComponents/wiki/Read-Digital-Input):** Get the value of the digital input of the ABB IRC5 robot controller.
+**[Read Digital Input](https://github.com/GabrielRumpf/RobotComponents/wiki/Read-Digital-Input):** Get the value of a defined digital input signal from the ABB IRC5 robot controller.
 
 **[Set Digital Output](https://github.com/GabrielRumpf/RobotComponents/wiki/Set-Digital-Output):** Set the value of the digital output of the ABB IRC5 robot controller.
 
