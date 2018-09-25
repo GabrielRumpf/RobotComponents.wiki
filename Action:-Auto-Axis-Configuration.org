@@ -8,7 +8,7 @@ Defines an instruction to set the axis configuration of the robot automatically 
 
 ** Output Parameter
 
-*Auto Axis Config:* Contains an instruction to set or unset the auto axis configuration for the robot as an Action for RAPID main code generation.
+*Auto Axis Config:* Contains an instruction to sets or unset the auto axis configuration for the robot as an Action for RAPID main code generation.
 
 ** Usage
 
