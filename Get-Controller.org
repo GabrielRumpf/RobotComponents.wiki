@@ -1,6 +1,6 @@
 ** Description
 
-This component is used to connect to a virtual or real ABB IRC5 robot controller and extract data from it.
+[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Controller-Utility][Controller Utility]]: This component is used to connect to a virtual or real ABB IRC5 robot controller and extract data from it.
 
 ** Input Parameter
 
