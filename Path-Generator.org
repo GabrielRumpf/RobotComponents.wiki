@@ -12,7 +12,7 @@
 
 *Robot Info:* Defines the robot based on a [[https://github.com/GabrielRumpf/RobotComponents/wiki/RobotInfo][Robot Info]] component.
 
-*Generate Path:* Generates the robot movement path in Rhino if set to true. Not: Decreases dramatically performance if the interpolation count is turned up.
+*Display Path:* Displays and generates the robot movement path in Rhino if set to true. Not: Decreases dramatically performance if the interpolation count is turned up.
 
 *Display Names:* Display the movement target names if set to true.
 
@@ -20,7 +20,7 @@
 
 *Axis Values*: Contains the current robot axis values as a list of doubles.
 
-*Movement Paths*: Contains all robot movement paths as a list of curves if the Generate Path input is set to true. This also visualizes the path in Rhino.
+*Movement Paths*: Contains all robot movement paths as a list of curves if the Display Path input is set to true. This also visualizes the path in Rhino.
 
 ** Usage
 
