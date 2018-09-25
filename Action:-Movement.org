@@ -16,7 +16,7 @@ Defines a linear or nonlinear movement instruction for simulation and RAPID main
 
 ** Usage
 
-*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]:* Plug the Movement output of this component into the [[https://github.com/GabrielRumpf/RobotComponents/wiki/RAPID-Generator][RAPID Generator]] component to generate a single robot movement instruction in the RAPID Main Code.
+*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Code-Generation][Code Generation]]:* Plug the Movement output of this component into the Actions input of the [[https://github.com/GabrielRumpf/RobotComponents/wiki/RAPID-Generator][RAPID Generator]] component to generate a single robot movement instruction in the RAPID Main Code.
 
 
 ** Examples
