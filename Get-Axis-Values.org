@@ -1,0 +1,17 @@
+** Description
+
+This component gets the current robot axis values from an ABB IRC5 robot controller.
+
+** Input Parameter
+
+*Robot Controller:* Defines the ABB IRC5 robot controller. A virtual or real ABB IRC5 robot controller can be defined by using the [[https://github.com/GabrielRumpf/RobotComponents/wiki/Get-Controller][Get Controller]] component.
+
+** Output Parameter
+
+*Axis Values:* Contains a list of doubles with the current robot axis values.
+
+** Usage
+
+*[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Simulation][Simulation]]:* The Axis Values output of this component can be plugged into the Axis Values input of a [[https://github.com/GabrielRumpf/RobotComponents/wiki/Forward-Kinematics][Forward Kinematics]] component to visualize the robot geometry inside of Rhino or calculate the robots end plane.
+
+** Examples
