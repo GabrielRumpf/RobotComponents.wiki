@@ -4,7 +4,7 @@ Code Generation components are used to generate the RAPID main and base Code for
 
 ## Functionality
 
-All Action components can be plugged into the Code Generator component which generates the RAPID main and base code for the ABB IRC5 robot controller. The RAPID main and base code can be then copied manually to the controller or uploaded and run by using the [Remote Connection](https://github.com/GabrielRumpf/RobotComponents/wiki/Remote-Connection) component from [Category: Controller Utility](https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Controller-Utility).
+All Action components can be plugged into the Code Generator component which generates the RAPID main and base code for the ABB IRC5 robot controller. The RAPID main and base code can be copied manually to the controller or uploaded and run by using the [Remote Connection](https://github.com/GabrielRumpf/RobotComponents/wiki/Remote-Connection) component from [Category: Controller Utility](https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Controller-Utility).
 
 ## Components
 
