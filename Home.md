@@ -19,4 +19,4 @@ RobotComponents uses the ABB PC SDK for real-time connection to ABB Robots, you 
 
 ## Example Files
 
-**[General Example](https://github.com/GabrielRumpf/RobotComponents/blob/master/Robot_Components_Example_Files.zip):** A general overview of all robot component categories and workflows.
+**[General Example](https://github.com/GabrielRumpf/RobotComponents/blob/master/Robot_Components_Example_Files.zip):** An overview of all robot component categories and workflows.
