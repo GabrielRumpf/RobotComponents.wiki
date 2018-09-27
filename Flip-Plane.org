@@ -1,6 +1,6 @@
 ** Description
 
-[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Utility][Utility]]: This component flips a plane. Useful for [Action: Target](https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Target) creation.
+[[https://github.com/GabrielRumpf/RobotComponents/wiki/Category:-Utility][Utility]]: This component flips a plane. Useful for [[https://github.com/GabrielRumpf/RobotComponents/wiki/Action:-Target][Action: Target]] creation.
 
 ** Input Parameter
 
